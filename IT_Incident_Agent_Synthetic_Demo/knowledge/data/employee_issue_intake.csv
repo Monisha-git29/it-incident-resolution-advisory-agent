@@ -1,0 +1,11 @@
+demo_label,employee_id,location,service,operating_system,issue_description,steps_already_tried,consent_to_create_ticket
+SYNTHETIC DEMONSTRATION DATA-NOT REAL.,DEMO-EMP-0003,Chennai,Email,Windows,Cannot send email; message remains in Outbox.,Checked internet connection; restarted email application,No
+SYNTHETIC DEMONSTRATION DATA-NOT REAL.,DEMO-EMP-0004,Bengaluru,Printer,Windows,Office printer appears offline.,Checked printer power; checked network cable,No
+SYNTHETIC DEMONSTRATION DATA-NOT REAL.,DEMO-EMP-0005,Hyderabad,Teams,Windows,Other meeting participants cannot hear me.,Checked headset connection; verified microphone settings,No
+SYNTHETIC DEMONSTRATION DATA-NOT REAL.,DEMO-EMP-0006,Pune,Wi-Fi,macOS,Wi-Fi connects but internet pages do not load.,Reconnected to the network; tested another website,No
+SYNTHETIC DEMONSTRATION DATA-NOT REAL.,DEMO-EMP-0007,Mysuru,VPN,Windows,VPN connection fails after entering the approved sign-in method.,Confirmed internet access; restarted VPN client,No
+SYNTHETIC DEMONSTRATION DATA-NOT REAL.,DEMO-EMP-0008,Chennai,Email,macOS,Inbox is not updating with new messages.,Refreshed mailbox; restarted email application,No
+SYNTHETIC DEMONSTRATION DATA-NOT REAL.,DEMO-EMP-0009,Coimbatore,Printer,macOS,Print job is stuck in the queue.,Checked selected printer; cleared print queue,No
+SYNTHETIC DEMONSTRATION DATA-NOT REAL.,DEMO-EMP-0010,Bengaluru,Wi-Fi,Windows,Unable to connect to the office Wi-Fi network.,Checked Wi-Fi is enabled,No
+SYNTHETIC DEMONSTRATION DATA-NOT REAL.,DEMO-EMP-0011,Hyderabad,Teams,macOS,Cannot hear other participants during a meeting.,Checked headset connection; verified audio device selection,No
+SYNTHETIC DEMONSTRATION DATA-NOT REAL.,DEMO-EMP-0012,Pune,VPN,macOS,VPN disconnects shortly after connecting.,Confirmed internet access; tried reconnecting once,No

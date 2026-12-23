@@ -1,0 +1,121 @@
+outage_ref,location,service,status,update_text,last_updated,demo_label
+DEMO-OUT-0001,Chennai,Wi-Fi,Active,Demonstration notice: controller issue recorded; estimated update time not supplied.,2026-01-01 08:00,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0002,Pune,Email,Resolved,Demonstration notice: Email service is under investigation at Kochi.,2026-02-02 09:07,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0003,Mysuru,VPN,Unknown,Demonstration notice: no verified status is available for this service and location.,2026-03-03 10:14,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0004,Pune,VPN,Resolved,Demonstration notice: recorded VPN issue at Pune is marked resolved.,2026-04-04 11:21,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0005,Coimbatore,Teams,Unknown,Demonstration notice: recorded Teams issue at Coimbatore is marked unknown.,2026-05-05 12:28,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0006,Chennai,Wi-Fi,Resolved,Demonstration notice: recorded Wi-Fi issue at Chennai is marked resolved.,2026-06-06 13:35,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0007,Kochi,Email,Active,Demonstration notice: Email service is under investigation at Kochi.,2026-07-07 14:42,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0008,Nagpur,Printer,Active,Demonstration notice: Printer service is under investigation at Nagpur.,2026-08-08 15:49,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0009,Pune,VPN,Unknown,Demonstration notice: recorded VPN issue at Pune is marked unknown.,2026-09-09 16:56,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0010,Coimbatore,Teams,Resolved,Demonstration notice: recorded Teams issue at Coimbatore is marked resolved.,2026-01-10 17:03,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0011,Chennai,Wi-Fi,Resolved,Demonstration notice: recorded Wi-Fi issue at Chennai is marked resolved.,2026-02-11 08:10,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0012,Kochi,Email,Resolved,Demonstration notice: recorded Email issue at Kochi is marked resolved.,2026-03-12 09:17,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0013,Nagpur,Printer,Active,Demonstration notice: Printer service is under investigation at Nagpur.,2026-04-13 10:24,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0014,Pune,VPN,Active,Demonstration notice: VPN service is under investigation at Pune.,2026-05-14 11:31,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0015,Coimbatore,Teams,Resolved,Demonstration notice: recorded Teams issue at Coimbatore is marked resolved.,2026-06-15 12:38,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0016,Chennai,Wi-Fi,Resolved,Demonstration notice: recorded Wi-Fi issue at Chennai is marked resolved.,2026-07-16 13:45,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0017,Kochi,Email,Unknown,Demonstration notice: recorded Email issue at Kochi is marked unknown.,2026-08-17 14:52,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0018,Nagpur,Printer,Resolved,Demonstration notice: recorded Printer issue at Nagpur is marked resolved.,2026-09-18 15:59,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0019,Pune,VPN,Active,Demonstration notice: VPN service is under investigation at Pune.,2026-01-19 16:06,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0020,Coimbatore,Teams,Active,Demonstration notice: Teams service is under investigation at Coimbatore.,2026-02-20 17:13,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0021,Chennai,Wi-Fi,Unknown,Demonstration notice: recorded Wi-Fi issue at Chennai is marked unknown.,2026-03-21 08:20,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0022,Kochi,Email,Resolved,Demonstration notice: recorded Email issue at Kochi is marked resolved.,2026-04-22 09:27,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0023,Nagpur,Printer,Resolved,Demonstration notice: recorded Printer issue at Nagpur is marked resolved.,2026-05-23 10:34,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0024,Pune,VPN,Resolved,Demonstration notice: recorded VPN issue at Pune is marked resolved.,2026-06-24 11:41,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0025,Coimbatore,Teams,Active,Demonstration notice: Teams service is under investigation at Coimbatore.,2026-07-25 12:48,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0026,Chennai,Wi-Fi,Active,Demonstration notice: Wi-Fi service is under investigation at Chennai.,2026-08-26 13:55,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0027,Kochi,Email,Resolved,Demonstration notice: recorded Email issue at Kochi is marked resolved.,2026-09-27 14:02,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0028,Nagpur,Printer,Resolved,Demonstration notice: recorded Printer issue at Nagpur is marked resolved.,2026-01-01 15:09,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0029,Pune,VPN,Unknown,Demonstration notice: recorded VPN issue at Pune is marked unknown.,2026-02-02 16:16,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0030,Coimbatore,Teams,Resolved,Demonstration notice: recorded Teams issue at Coimbatore is marked resolved.,2026-03-03 17:23,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0031,Chennai,Wi-Fi,Active,Demonstration notice: Wi-Fi service is under investigation at Chennai.,2026-04-04 08:30,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0032,Kochi,Email,Active,Demonstration notice: Email service is under investigation at Kochi.,2026-05-05 09:37,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0033,Nagpur,Printer,Unknown,Demonstration notice: recorded Printer issue at Nagpur is marked unknown.,2026-06-06 10:44,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0034,Pune,VPN,Resolved,Demonstration notice: recorded VPN issue at Pune is marked resolved.,2026-07-07 11:51,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0035,Coimbatore,Teams,Resolved,Demonstration notice: recorded Teams issue at Coimbatore is marked resolved.,2026-08-08 12:58,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0036,Chennai,Wi-Fi,Resolved,Demonstration notice: recorded Wi-Fi issue at Chennai is marked resolved.,2026-09-09 13:05,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0037,Kochi,Email,Active,Demonstration notice: Email service is under investigation at Kochi.,2026-01-10 14:12,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0038,Nagpur,Printer,Active,Demonstration notice: Printer service is under investigation at Nagpur.,2026-02-11 15:19,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0039,Pune,VPN,Resolved,Demonstration notice: recorded VPN issue at Pune is marked resolved.,2026-03-12 16:26,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0040,Coimbatore,Teams,Resolved,Demonstration notice: recorded Teams issue at Coimbatore is marked resolved.,2026-04-13 17:33,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0041,Chennai,Wi-Fi,Unknown,Demonstration notice: recorded Wi-Fi issue at Chennai is marked unknown.,2026-05-14 08:40,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0042,Kochi,Email,Resolved,Demonstration notice: recorded Email issue at Kochi is marked resolved.,2026-06-15 09:47,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0043,Nagpur,Printer,Active,Demonstration notice: Printer service is under investigation at Nagpur.,2026-07-16 10:54,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0044,Pune,VPN,Active,Demonstration notice: VPN service is under investigation at Pune.,2026-08-17 11:01,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0045,Coimbatore,Teams,Unknown,Demonstration notice: recorded Teams issue at Coimbatore is marked unknown.,2026-09-18 12:08,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0046,Chennai,Wi-Fi,Resolved,Demonstration notice: recorded Wi-Fi issue at Chennai is marked resolved.,2026-01-19 13:15,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0047,Kochi,Email,Resolved,Demonstration notice: recorded Email issue at Kochi is marked resolved.,2026-02-20 14:22,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0048,Nagpur,Printer,Resolved,Demonstration notice: recorded Printer issue at Nagpur is marked resolved.,2026-03-21 15:29,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0049,Pune,VPN,Active,Demonstration notice: VPN service is under investigation at Pune.,2026-04-22 16:36,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0050,Coimbatore,Teams,Active,Demonstration notice: Teams service is under investigation at Coimbatore.,2026-05-23 17:43,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0051,Chennai,Wi-Fi,Resolved,Demonstration notice: recorded Wi-Fi issue at Chennai is marked resolved.,2026-06-24 08:50,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0052,Kochi,Email,Resolved,Demonstration notice: recorded Email issue at Kochi is marked resolved.,2026-07-25 09:57,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0053,Nagpur,Printer,Unknown,Demonstration notice: recorded Printer issue at Nagpur is marked unknown.,2026-08-26 10:04,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0054,Pune,VPN,Resolved,Demonstration notice: recorded VPN issue at Pune is marked resolved.,2026-09-27 11:11,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0055,Coimbatore,Teams,Active,Demonstration notice: Teams service is under investigation at Coimbatore.,2026-01-01 12:18,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0056,Chennai,Wi-Fi,Active,Demonstration notice: Wi-Fi service is under investigation at Chennai.,2026-02-02 13:25,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0057,Kochi,Email,Unknown,Demonstration notice: recorded Email issue at Kochi is marked unknown.,2026-03-03 14:32,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0058,Nagpur,Printer,Resolved,Demonstration notice: recorded Printer issue at Nagpur is marked resolved.,2026-04-04 15:39,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0059,Pune,VPN,Resolved,Demonstration notice: recorded VPN issue at Pune is marked resolved.,2026-05-05 16:46,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0060,Coimbatore,Teams,Resolved,Demonstration notice: recorded Teams issue at Coimbatore is marked resolved.,2026-06-06 17:53,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0061,Chennai,Wi-Fi,Active,Demonstration notice: Wi-Fi service is under investigation at Chennai.,2026-07-07 08:00,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0062,Kochi,Email,Active,Demonstration notice: Email service is under investigation at Kochi.,2026-08-08 09:07,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0063,Nagpur,Printer,Resolved,Demonstration notice: recorded Printer issue at Nagpur is marked resolved.,2026-09-09 10:14,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0064,Pune,VPN,Resolved,Demonstration notice: recorded VPN issue at Pune is marked resolved.,2026-01-10 11:21,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0065,Coimbatore,Teams,Unknown,Demonstration notice: recorded Teams issue at Coimbatore is marked unknown.,2026-02-11 12:28,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0066,Chennai,Wi-Fi,Resolved,Demonstration notice: recorded Wi-Fi issue at Chennai is marked resolved.,2026-03-12 13:35,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0067,Kochi,Email,Active,Demonstration notice: Email service is under investigation at Kochi.,2026-04-13 14:42,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0068,Nagpur,Printer,Active,Demonstration notice: Printer service is under investigation at Nagpur.,2026-05-14 15:49,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0069,Pune,VPN,Unknown,Demonstration notice: recorded VPN issue at Pune is marked unknown.,2026-06-15 16:56,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0070,Coimbatore,Teams,Resolved,Demonstration notice: recorded Teams issue at Coimbatore is marked resolved.,2026-07-16 17:03,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0071,Chennai,Wi-Fi,Resolved,Demonstration notice: recorded Wi-Fi issue at Chennai is marked resolved.,2026-08-17 08:10,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0072,Kochi,Email,Resolved,Demonstration notice: recorded Email issue at Kochi is marked resolved.,2026-09-18 09:17,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0073,Nagpur,Printer,Active,Demonstration notice: Printer service is under investigation at Nagpur.,2026-01-19 10:24,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0074,Pune,VPN,Active,Demonstration notice: VPN service is under investigation at Pune.,2026-02-20 11:31,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0075,Coimbatore,Teams,Resolved,Demonstration notice: recorded Teams issue at Coimbatore is marked resolved.,2026-03-21 12:38,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0076,Chennai,Wi-Fi,Resolved,Demonstration notice: recorded Wi-Fi issue at Chennai is marked resolved.,2026-04-22 13:45,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0077,Kochi,Email,Unknown,Demonstration notice: recorded Email issue at Kochi is marked unknown.,2026-05-23 14:52,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0078,Nagpur,Printer,Resolved,Demonstration notice: recorded Printer issue at Nagpur is marked resolved.,2026-06-24 15:59,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0079,Pune,VPN,Active,Demonstration notice: VPN service is under investigation at Pune.,2026-07-25 16:06,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0080,Coimbatore,Teams,Active,Demonstration notice: Teams service is under investigation at Coimbatore.,2026-08-26 17:13,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0081,Chennai,Wi-Fi,Unknown,Demonstration notice: recorded Wi-Fi issue at Chennai is marked unknown.,2026-09-27 08:20,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0082,Kochi,Email,Resolved,Demonstration notice: recorded Email issue at Kochi is marked resolved.,2026-01-01 09:27,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0083,Nagpur,Printer,Resolved,Demonstration notice: recorded Printer issue at Nagpur is marked resolved.,2026-02-02 10:34,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0084,Pune,VPN,Resolved,Demonstration notice: recorded VPN issue at Pune is marked resolved.,2026-03-03 11:41,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0085,Coimbatore,Teams,Active,Demonstration notice: Teams service is under investigation at Coimbatore.,2026-04-04 12:48,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0086,Chennai,Wi-Fi,Active,Demonstration notice: Wi-Fi service is under investigation at Chennai.,2026-05-05 13:55,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0087,Kochi,Email,Resolved,Demonstration notice: recorded Email issue at Kochi is marked resolved.,2026-06-06 14:02,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0088,Nagpur,Printer,Resolved,Demonstration notice: recorded Printer issue at Nagpur is marked resolved.,2026-07-07 15:09,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0089,Pune,VPN,Unknown,Demonstration notice: recorded VPN issue at Pune is marked unknown.,2026-08-08 16:16,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0090,Coimbatore,Teams,Resolved,Demonstration notice: recorded Teams issue at Coimbatore is marked resolved.,2026-09-09 17:23,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0091,Chennai,Wi-Fi,Active,Demonstration notice: Wi-Fi service is under investigation at Chennai.,2026-01-10 08:30,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0092,Kochi,Email,Active,Demonstration notice: Email service is under investigation at Kochi.,2026-02-11 09:37,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0093,Nagpur,Printer,Unknown,Demonstration notice: recorded Printer issue at Nagpur is marked unknown.,2026-03-12 10:44,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0094,Pune,VPN,Resolved,Demonstration notice: recorded VPN issue at Pune is marked resolved.,2026-04-13 11:51,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0095,Coimbatore,Teams,Resolved,Demonstration notice: recorded Teams issue at Coimbatore is marked resolved.,2026-05-14 12:58,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0096,Chennai,Wi-Fi,Resolved,Demonstration notice: recorded Wi-Fi issue at Chennai is marked resolved.,2026-06-15 13:05,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0097,Kochi,Email,Active,Demonstration notice: Email service is under investigation at Kochi.,2026-07-16 14:12,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0098,Nagpur,Printer,Active,Demonstration notice: Printer service is under investigation at Nagpur.,2026-08-17 15:19,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0099,Pune,VPN,Resolved,Demonstration notice: recorded VPN issue at Pune is marked resolved.,2026-09-18 16:26,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0100,Coimbatore,Teams,Resolved,Demonstration notice: recorded Teams issue at Coimbatore is marked resolved.,2026-01-19 17:33,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0101,Chennai,Wi-Fi,Unknown,Demonstration notice: recorded Wi-Fi issue at Chennai is marked unknown.,2026-02-20 08:40,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0102,Kochi,Email,Resolved,Demonstration notice: recorded Email issue at Kochi is marked resolved.,2026-03-21 09:47,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0103,Nagpur,Printer,Active,Demonstration notice: Printer service is under investigation at Nagpur.,2026-04-22 10:54,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0104,Pune,VPN,Active,Demonstration notice: VPN service is under investigation at Pune.,2026-05-23 11:01,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0105,Coimbatore,Teams,Unknown,Demonstration notice: recorded Teams issue at Coimbatore is marked unknown.,2026-06-24 12:08,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0106,Chennai,Wi-Fi,Resolved,Demonstration notice: recorded Wi-Fi issue at Chennai is marked resolved.,2026-07-25 13:15,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0107,Kochi,Email,Resolved,Demonstration notice: recorded Email issue at Kochi is marked resolved.,2026-08-26 14:22,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0108,Nagpur,Printer,Resolved,Demonstration notice: recorded Printer issue at Nagpur is marked resolved.,2026-09-27 15:29,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0109,Pune,VPN,Active,Demonstration notice: VPN service is under investigation at Pune.,2026-01-01 16:36,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0110,Coimbatore,Teams,Active,Demonstration notice: Teams service is under investigation at Coimbatore.,2026-02-02 17:43,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0111,Chennai,Wi-Fi,Resolved,Demonstration notice: recorded Wi-Fi issue at Chennai is marked resolved.,2026-03-03 08:50,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0112,Kochi,Email,Resolved,Demonstration notice: recorded Email issue at Kochi is marked resolved.,2026-04-04 09:57,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0113,Nagpur,Printer,Unknown,Demonstration notice: recorded Printer issue at Nagpur is marked unknown.,2026-05-05 10:04,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0114,Pune,VPN,Resolved,Demonstration notice: recorded VPN issue at Pune is marked resolved.,2026-06-06 11:11,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0115,Coimbatore,Teams,Active,Demonstration notice: Teams service is under investigation at Coimbatore.,2026-07-07 12:18,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0116,Chennai,Wi-Fi,Active,Demonstration notice: Wi-Fi service is under investigation at Chennai.,2026-08-08 13:25,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0117,Kochi,Email,Unknown,Demonstration notice: recorded Email issue at Kochi is marked unknown.,2026-09-09 14:32,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0118,Nagpur,Printer,Resolved,Demonstration notice: recorded Printer issue at Nagpur is marked resolved.,2026-01-10 15:39,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0119,Pune,VPN,Resolved,Demonstration notice: recorded VPN issue at Pune is marked resolved.,2026-02-11 16:46,SYNTHETIC DEMONSTRATION DATA-NOT REAL.
+DEMO-OUT-0120,Coimbatore,Teams,Resolved,Demonstration notice: recorded Teams issue at Coimbatore is marked resolved.,2026-03-12 17:53,SYNTHETIC DEMONSTRATION DATA-NOT REAL.

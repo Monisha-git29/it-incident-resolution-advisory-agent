@@ -1,0 +1,66 @@
+{
+  "file_label": "SYNTHETIC DEMONSTRATION DATA-NOT REAL.",
+  "document_status": "Synthetic demonstration data; not approved rules",
+  "service_rules": [
+    {
+      "service": "Wi-Fi",
+      "symptom_keywords": [
+        "Cannot connect to office Wi-Fi",
+        "Connection drops repeatedly",
+        "Connected but no internet access"
+      ],
+      "default_priority": "Medium",
+      "escalate_after_attempts": 3,
+      "rule_label": "Illustrative demo rule\u2014confirm with trainer before use."
+    },
+    {
+      "service": "Email",
+      "symptom_keywords": [
+        "Mail will not send",
+        "Inbox is not refreshing",
+        "Email client keeps asking to sign in"
+      ],
+      "default_priority": "Medium",
+      "escalate_after_attempts": 3,
+      "rule_label": "Illustrative demo rule\u2014confirm with trainer before use."
+    },
+    {
+      "service": "Printer",
+      "symptom_keywords": [
+        "Printer shows offline",
+        "Print job remains queued",
+        "Pages print with faded text"
+      ],
+      "default_priority": "Medium",
+      "escalate_after_attempts": 3,
+      "rule_label": "Illustrative demo rule\u2014confirm with trainer before use."
+    },
+    {
+      "service": "VPN",
+      "symptom_keywords": [
+        "VPN connection fails",
+        "VPN disconnects during work",
+        "VPN sign-in loops"
+      ],
+      "default_priority": "Medium",
+      "escalate_after_attempts": 3,
+      "rule_label": "Illustrative demo rule\u2014confirm with trainer before use."
+    },
+    {
+      "service": "Teams",
+      "symptom_keywords": [
+        "Cannot join a meeting",
+        "Audio device is not detected",
+        "Messages are not syncing"
+      ],
+      "default_priority": "Medium",
+      "escalate_after_attempts": 3,
+      "rule_label": "Illustrative demo rule\u2014confirm with trainer before use."
+    }
+  ],
+  "notes": [
+    "The project guide requires escalation rules but does not specify the actual thresholds or priority mapping.",
+    "The values in this file are illustrative only and must be confirmed with the trainer before use.",
+    "Never request passwords or advise disabling security controls."
+  ]
+}

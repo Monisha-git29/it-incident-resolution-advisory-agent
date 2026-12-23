@@ -1,0 +1,31 @@
+# Secrets & Environment Variables (NEVER commit .env)
+.env
+**/.env
+*.env
+!.env.example
+!**/.env.example
+
+# Python caches & virtual environments
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Test & tool caches
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local backups & archives
+backup_initial/
+*.zip
+
+# Local generated outputs & saved snapshots
+results/
+**/results/
+
+# Local FAISS vector index (auto-rebuilt from FINAL KNOWLEDGE SOURCE.docx)
+IT_Incident_Agent_Synthetic_Demo/knowledge/src/faiss_index/
